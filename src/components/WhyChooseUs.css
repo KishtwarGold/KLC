@@ -1,0 +1,169 @@
+.why-section {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.why-content {
+  flex: 1;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background: #2563eb;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.why-content h2 {
+  font-size: 2.8rem;
+  color: #0f172a;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.why-content p {
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  max-width: 500px;
+}
+
+.why-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.why-content li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 16px;
+
+  font-size: 1rem;
+  color: #334155;
+  font-weight: 500;
+}
+
+.why-content li svg {
+  color: #2563eb;
+  font-size: 14px;
+}
+
+/* Image Side */
+
+.why-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.why-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .why-section {
+    gap: 40px;
+  }
+
+  .why-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .why-image img {
+    max-width: 400px;
+  }
+}
+
+ /* Mobile view  */
+@media (max-width: 768px) {
+  .why-section {
+    flex-direction: column;
+    gap: 25px;
+    margin: 50px auto;
+    padding: 0 15px;
+  }
+
+  /* Full width image */
+  .why-image {
+    width: 100%;
+  }
+
+  .why-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* Content */
+  .why-content {
+    width: 100%;
+  }
+
+  .line {
+    margin-bottom: 15px;
+  }
+
+  .why-content h2 {
+    font-size: 2rem;
+    text-align: left;
+    margin-bottom: 15px;
+  }
+
+  .why-content p {
+    text-align: left;
+    max-width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+  }
+
+  /* Points in 2 columns */
+  .why-content ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .why-content li {
+    margin: 0;
+    font-size: 0.9rem;
+    align-items: flex-start;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .why-content {
+    padding: 15px;
+  }
+
+  .why-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .why-content p {
+    font-size: 0.95rem;
+  }
+
+  .why-content li {
+    font-size: 0.9rem;
+  }
+}

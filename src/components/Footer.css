@@ -1,0 +1,218 @@
+.footer {
+  background: #123d82;
+  color: #ffffff;
+  padding: 45px 8% 15px;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 35px;
+  align-items: start;
+}
+
+/* =========================
+   BRAND SECTION
+========================= */
+
+.brand-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #ffffff;
+  flex-shrink: 0;
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-text h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.brand-text span {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: #89c7ff;
+}
+
+.footer-brand p {
+  max-width: 280px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.footer-links h3,
+.footer-contact h3 {
+  margin-bottom: 18px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.footer-links a {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85);
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #89c7ff;
+  padding-left: 5px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+}
+
+.icon {
+  color: #89c7ff;
+  font-size: 15px;
+}
+
+.hours {
+  margin-top: 18px;
+}
+
+.hours strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #89c7ff;
+}
+
+.hours span {
+  display: block;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: white;
+  color: #123d82;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bottom {
+  margin-top: 35px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 35px 20px 15px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .brand-header {
+    justify-content: flex-start;
+  }
+
+  .logo-circle {
+    width: 55px;
+    height: 55px;
+  }
+
+  .brand-text h2 {
+    font-size: 1.2rem;
+  }
+
+  .brand-text span {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
+}
